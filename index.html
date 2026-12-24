@@ -207,6 +207,53 @@ a{color:var(--accent-ink)}
 </tbody></table></div>
 <p>Our $1,500 Starter sits at the low end (freelancer/small-agency band). Our $2,500 Growth sits at the bottom of the North American agency sweet spot, below the $3,199-$3,209 averages. Neither price is aggressive for competitive B2B keywords. Both only work if delivery hours fit (question D3, Offer tab).</p>
 
+<h3>Enterprise value gained: pages to traffic to sales to recurring revenue</h3>
+<p class="lead">Worked model on the Revenue tab's own top-10 Wave 1 numbers, extended to MRR, ARR, LTV, and enterprise value. Full assumptions and formulas: <a href="docs/enterprise-value-model-2026-12-24.md">docs/enterprise-value-model-2026-12-24.md</a>. Read the flags under the tables before quoting any figure: search volumes are hypothetical (no measured traffic yet), revenue is gross (Talentuch margin unknown, question B4), and the value multiple is illustrative (Talentuch is an agency, not SaaS).</p>
+
+<h3>Step 1: the chain at maturity (base case, top 10 pages)</h3>
+<div class="twrap"><table>
+<thead><tr><th>Step</th><th>Base case per month</th><th>Conversion from previous step</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Pages live (Wave 1 modelled)</td><td>10 pages (237 rated in inventory, scale-up uncounted)</td><td>-</td><td>Revenue tab model</td></tr>
+<tr><td>Searches</td><td>33,979 (midpoint sum of REV ranges)</td><td>-</td><td>Hypothetical volumes, UNVERIFIED</td></tr>
+<tr><td>Visits</td><td>1,700</td><td>5.0% blended click rate</td><td>Revenue tab model</td></tr>
+<tr><td>Buyer leads</td><td>49.5</td><td>2.9% of visits (hire pages about 2.5% form rate; salary guides 8.5% downloads x 35% buyer share)</td><td>Revenue tab model</td></tr>
+<tr><td>Clients at maturity</td><td>2.69/mo</td><td>5.4% of buyer leads (hire pages 10% close, salary-guide leads 4%)</td><td>Revenue tab model</td></tr>
+<tr><td>New recurring revenue</td><td>$4,356/mo added ($1,619 blended ARPU x 2.69 clients)</td><td>-</td><td>ARPU implied by REV base; plan mix UNVERIFIED (B1)</td></tr>
+<tr><td>LTV per client</td><td>$19,432 (ARPU x 12 months; Standard-only would be $41,988)</td><td>-</td><td>Retention UNVERIFIED (B3)</td></tr>
+</tbody></table></div>
+
+<div class="bar-row"><span>Search to visit</span><span class="bar-track" style="display:block"><span class="bar-fill" style="display:block;width:92%"></span></span><span>5.0%</span></div>
+<div class="bar-row"><span>Visit to buyer lead</span><span class="bar-track" style="display:block"><span class="bar-fill" style="display:block;width:54%"></span></span><span>2.9%</span></div>
+<div class="bar-row"><span>Lead to client</span><span class="bar-track" style="display:block"><span class="bar-fill blue" style="display:block;width:100%"></span></span><span>5.4%</span></div>
+<div class="bar-row"><span>Visit to client (overall)</span><span class="bar-track" style="display:block"><span class="bar-fill blue" style="display:block;width:3%"></span></span><span>0.16%</span></div>
+<p class="src">Bars scaled to the largest step rate (5.4%). The overall rate is the honest one: about 1 paying client per 630 visits in the base model.</p>
+
+<h3>Step 2: enterprise value calculator (change lifetime, fee, or multiple)</h3>
+<p class="lead">Assumptions: no acquisition in months 1-2, linear ramp to maturity by month 7, each monthly client cohort pays ARPU for the lifetime you set, then churns. Cases use the Revenue tab low/base/high new MRR ($411 / $4,356 / $18,718 per month at maturity). High needs about 139 clients/year from a 15-person team: a ceiling, not a plan.</p>
+<div class="calc">
+<label>Client lifetime (months)<input type="number" id="ev-life" value="12" min="1"></label>
+<label>Our SEO fee per month ($)<input type="number" id="ev-fee" value="2500" min="0"></label>
+<label>Enterprise value multiple (x ARR)<input type="number" id="ev-mult" value="1" step="0.5" min="0"></label>
+</div>
+<div class="outbox" id="ev-kpis"></div>
+<div id="ev-table"></div>
+<div id="ev-chart"></div>
+<p class="note" id="ev-note"></p>
+<div id="ev-sens"></div>
+
+<h3>Step 3: break-even and channel comparison (base case)</h3>
+<div class="twrap"><table>
+<thead><tr><th>Comparison</th><th>Number</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>Clients/mo to cover $2,500/mo Growth fee</td><td>1.67 Basic ($1,499) / 1.54 blended / 0.71 Standard ($3,499) / 0.42 Enterprise ($5,899)</td><td>Subscription revenue alone, before delivery costs</td></tr>
+<tr><td>One contingency placement</td><td>About $28,000 covers 11.2 months of the fee</td><td>20% of a $140k salary, one-off fee (not MRR)</td></tr>
+<tr><td>Cost per client via SEO at maturity</td><td>About $929 ($2,500 / 2.69 clients)</td><td>Gross, before delivery costs</td></tr>
+<tr><td>Cost per client via lead gen</td><td>$1,500 at $300/meeting and 20% close (close UNVERIFIED)</td><td>From the calculator above; SEO also keeps sending leads after spend stops, meetings do not</td></tr>
+<tr><td>Longer client lifetime (base)</td><td>6 mo: ARR $313,632 / 12 mo: $627,264 / 18 mo: $940,896</td><td>Retention is the biggest lever after traffic; Talentuch must confirm theirs (B3)</td></tr>
+</tbody></table></div>
+<p><b>Counted as $0 in this model:</b> candidate-pool growth from job-seeker pages, pages beyond the top 10 modelled here, and brand or AI-answer-engine citation lift. <b>What could kill the model:</b> real search volumes (currently hypothetical), Talentuch plan mix and margin (B1/B4), and delivery capacity at the High case. Day-90 measured click, form, and close rates replace every assumption above.</p>
+
 <h3>Strongest counterarguments to $300 + 10% (attack round)</h3>
 <p>1. <b>Cheaper published substitutes exist.</b> $250 attended at AppointmentSetters, $150 at volume, $100-$300 + $200/mo at ConnectLead, offshore SDR teams working out near $225/meeting at median quota (derived: CIENCE 5-SDR offshore example $11,249/mo at Bridge Group median 10 held/SDR). Upwork/Fiverr headline prices are near zero (direct pages blocked, search excerpts only, quality unproven). Answer: 5-check qualification + live-signal lists + pilot at $200. Do not claim no cheaper option exists.</p>
 <p>2. <b>Pay-per-meeting rewards loose qualification.</b> Two sellers with opposite incentives (a pay-per-meeting seller and a retainer seller) both warn the model tempts setters to loosen "qualified," burn domains with volume, and fight over no-shows. Answer: written 5-check definition, held-not-booked billing, objection window in the contract.</p>
@@ -400,9 +447,9 @@ window.addEventListener('hashchange', initFromHash);
   const top = PAGES.slice().sort((a, b) => num(b.Combined) - num(a.Combined) || num(b.Conversion) - num(a.Conversion)).slice(0, 7);
   document.querySelector('#topPages').innerHTML = top.map(p => '<div class="toprow"><span>' + esc(p.Page) + '<span class="pill">' + esc(p.Category) + '</span></span><span><b>' + esc(p.Combined) + '</b> avg</span></div>').join('');
   document.querySelector('#scenarios').innerHTML =
-    '<div class="kpi"><div class="n">~$24k</div><div class="l">Cautious case, year 1</div></div>' +
-    '<div class="kpi"><div class="n">~$323k</div><div class="l">Middle case, year 1 (about $24k/month after year 1)</div></div>' +
-    '<div class="kpi"><div class="n">~$1.69M</div><div class="l">Best case, year 1 (ceiling, needs capacity we have not verified)</div></div>';
+    '<div class="kpi"><div class="n">~$15k</div><div class="l">Low case, cumulative gross revenue year 1 (Economics tab model)</div></div>' +
+    '<div class="kpi"><div class="n">~$161k</div><div class="l">Base case, cumulative gross revenue year 1 (steady ARR $627k by month 18)</div></div>' +
+    '<div class="kpi"><div class="n">~$693k</div><div class="l">High case year 1 (ceiling, needs capacity we have not verified)</div></div>';
 })();
 
 /* Categories tab: just the categories, plain words. */
@@ -517,6 +564,82 @@ function initFromHash(){
   run();
 })();
 
+
+/* Enterprise value model: Revenue tab low/base/high cohorts extended to MRR/ARR/EV */
+(function evModel(){
+  const lifeEl = document.getElementById('ev-life'), feeEl = document.getElementById('ev-fee'), multEl = document.getElementById('ev-mult');
+  const kpisEl = document.getElementById('ev-kpis'), tableEl = document.getElementById('ev-table'), chartEl = document.getElementById('ev-chart'), noteEl = document.getElementById('ev-note'), sensEl = document.getElementById('ev-sens');
+  if(!lifeEl || !kpisEl) return;
+  const money = n => '$' + Math.round(n).toLocaleString('en-US');
+  const ARPU = 4356 / 2.69; /* $1,619 blended, implied by REV base */
+  const CASES = [['Low', 411], ['Base', 4356], ['High (ceiling)', 18718]];
+  function acq(m){ if(m <= 2) return 0; if(m >= 7) return 1; return (m - 2) / 5; }
+  function sim(clientsPerMo, lifetime, months, arpu){
+    const cohorts = [], mrr = [0];
+    for(let m = 1; m <= months; m++){
+      cohorts.push(clientsPerMo * acq(m));
+      let t = 0;
+      for(let age = 0; age < cohorts.length && age < lifetime; age++) t += cohorts[cohorts.length - 1 - age] * arpu;
+      mrr.push(t);
+    }
+    return mrr;
+  }
+  function run(){
+    const life = Math.max(1, parseFloat(lifeEl.value || '12') || 12);
+    const fee = Math.max(0, parseFloat(feeEl.value || '0') || 0);
+    const mult = Math.max(0, parseFloat(multEl.value || '1') || 0);
+    const months = 36;
+    const rows = CASES.map(c => {
+      const clients = c[1] / ARPU;
+      const mrr = sim(clients, life, months, ARPU);
+      const cum = mrr.slice(1).reduce((a, b) => a + b, 0);
+      let payback = '-', paid = 0, running = 0;
+      for(let m = 1; m <= months; m++){ paid += fee; running += mrr[m]; if(payback === '-' && running > paid) payback = 'month ' + m; }
+      return { name: c[0], clients, newMRR: c[1], mrr, cum, steady: mrr[months], arr: mrr[months] * 12, ev: mrr[months] * 12 * mult, payback };
+    });
+    const base = rows[1];
+    kpisEl.innerHTML = [
+      [money(base.arr), 'Base ARR run-rate at month 36 (steady state)'],
+      [money(base.ev), 'Base enterprise value at month 36 (' + mult + 'x ARR, illustrative)'],
+      [money(base.cum), 'Base cumulative gross revenue, 36 months'],
+      [base.payback, 'Base payback vs our fees (gross revenue)'],
+    ].map(r => '<div class="kpi"><div class="n">' + r[0] + '</div><div class="l">' + r[1] + '</div></div>').join('');
+    tableEl.innerHTML = '<div class="twrap"><table><thead><tr><th>Case</th><th>Clients/mo at maturity</th><th>New MRR/mo cohort</th><th>MRR at month 12</th><th>Steady MRR (month 36)</th><th>ARR run-rate</th><th>Cumulative revenue 36 mo</th><th>Revenue minus our fees 36 mo</th><th>Payback</th><th>Enterprise value @ ' + mult + 'x ARR</th></tr></thead><tbody>' +
+      rows.map(r => '<tr><td>' + r.name + '</td><td>' + r.clients.toFixed(2) + '</td><td>' + money(r.newMRR) + '</td><td>' + money(r.mrr[12]) + '</td><td>' + money(r.steady) + '</td><td>' + money(r.arr) + '</td><td>' + money(r.cum) + '</td><td>' + money(r.cum - fee * months) + '</td><td>' + r.payback + '</td><td>' + money(r.ev) + '</td></tr>').join('') +
+      '</tbody></table></div>';
+    /* SVG grouped bars: Low vs Base MRR at selected months (High is off-chart, see table) */
+    const pts = [3, 6, 9, 12, 18, 24, 36];
+    const W = 720, H = 250, padL = 64, padB = 28, padT = 14;
+    const maxV = Math.max.apply(null, rows[0].mrr.concat(rows[1].mrr)) * 1.15 || 1;
+    const iw = (W - padL - 10) / pts.length, bw = Math.min(26, iw * 0.32);
+    const y = v => H - padB - (v / maxV) * (H - padB - padT);
+    let svg = '<svg viewBox="0 0 ' + W + ' ' + H + '" width="100%" role="img" aria-label="MRR run-rate by month for Low and Base cases" style="background:#fff;border:1px solid #e8e8ed;border-radius:12px">';
+    [0, 0.5, 1].forEach(f => { const v = maxV * f; svg += '<line x1="' + padL + '" y1="' + y(v) + '" x2="' + (W - 10) + '" y2="' + y(v) + '" stroke="#ececf0"/><text x="' + (padL - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end" font-size="11" fill="#6e6e73">$' + Math.round(v / 1000) + 'k</text>'; });
+    pts.forEach((m, i) => {
+      const cx = padL + iw * i + iw / 2;
+      const lo = rows[0].mrr[m], ba = rows[1].mrr[m];
+      svg += '<rect x="' + (cx - bw - 2) + '" y="' + y(lo) + '" width="' + bw + '" height="' + Math.max(0, H - padB - y(lo)) + '" fill="#6e6e73" rx="3"><title>Low month ' + m + ': ' + money(lo) + '</title></rect>';
+      svg += '<rect x="' + (cx + 2) + '" y="' + y(ba) + '" width="' + bw + '" height="' + Math.max(0, H - padB - y(ba)) + '" fill="#b3540a" rx="3"><title>Base month ' + m + ': ' + money(ba) + '</title></rect>';
+      svg += '<text x="' + cx + '" y="' + (H - 8) + '" text-anchor="middle" font-size="11" fill="#6e6e73">mo ' + m + '</text>';
+    });
+    svg += '<text x="' + padL + '" y="12" font-size="12" fill="#1d1d1f">MRR run-rate: Low (grey) vs Base (orange). High ceiling off-chart, see table.</text></svg>';
+    chartEl.innerHTML = svg;
+    noteEl.textContent = 'Plateau after month 18 is churn balancing new clients at the lifetime you set (' + life + ' months). Change lifetime up and the plateau rises; the fee and multiple only change payback and value, not traffic.';
+    /* Sensitivity: Base case lifetime, ARPU, margin */
+    const sRows = [6, Math.round(life), 18].filter((v, i, a) => a.indexOf(v) === i).map(lt => {
+      const s = sim(base.clients, lt, months, ARPU);
+      return '<tr><td>Client lifetime ' + lt + ' months</td><td>' + money(s[months] * 12) + '</td><td>Steady ARR run-rate (Base)</td></tr>';
+    }).join('');
+    const aRows = [['Basic $1,499', 1499], ['Blended $1,619', ARPU], ['Standard $3,499', 3499]].map(a => {
+      const s = sim(base.clients, life, months, a[1]);
+      return '<tr><td>ARPU ' + a[0] + '</td><td>' + money(s[months] * 12) + '</td><td>Steady ARR run-rate (Base, same client count)</td></tr>';
+    }).join('');
+    const mRows = [30, 50].map(pct => '<tr><td>Gross margin ' + pct + '%</td><td>' + money(base.cum * pct / 100) + '</td><td>Cumulative gross profit 36 mo (Base, before our fees and Talentuch overheads)</td></tr>').join('');
+    sensEl.innerHTML = '<h3>Sensitivity: what moves the value most (Base case)</h3><div class="twrap"><table><thead><tr><th>Change this</th><th>Result</th><th>Note</th></tr></thead><tbody>' + sRows + aRows + mRows + '</tbody></table></div>';
+  }
+  [lifeEl, feeEl, multEl].forEach(el => el.addEventListener('input', run));
+  run();
+})();
 
 initFromHash();
 </script>
