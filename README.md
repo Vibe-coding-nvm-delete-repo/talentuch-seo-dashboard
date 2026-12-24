@@ -1,18 +1,13 @@
 # Talentuch dashboard
 
-Interactive dashboard and planning hub: 130 rated SEO pages, 160 competitor domains, revenue model, plus lead-gen economics, funnel benchmarks, offer, questionnaire, and contract drafts. Static single-file site (index.html), no build step.
+Static site in index.html. Open #overview, #categories, #pages, #competitors, #revenue, #economics, #lead-gen or #offer. A category can be linked directly with #pages/SAP%20Hiring.
 
-Each tab is its own slug (hash route, shareable):
+## Review on 24 December 2026
 
-- `#overview`
-- `#categories`
-- `#pages` (and `#pages/<Category>` for a filtered view)
-- `#competitors`
-- `#revenue`
-- `#economics` (industry-standard lead-gen pricing, Talentuch ceiling math, SEO benchmarks, live calculator)
-- `#lead-gen` (funnel benchmarks with denominators, evidence-adjusted projections by emails/day, sending limits, pilot measurement plan)
-- `#offer` (draft price, fee/commission tradeoffs, the 30 pricing questions, contract essentials)
+The original inventory mixed 237 ideas with existing pages. The current view separates four live hubs from 29 suggested sections. The competitor view requires a first-party service page with SAP or Dynamics recruitment. Seven examples remain from the 160 entries. Exclusion does not establish that a business is inactive or that a topic has no demand.
 
-Planning docs live in `docs/`: pricing-and-projection-talentuch.md, contract-talentuch-basic-draft.md, leadgen-pricing-research-2026-12-23.md (sourced evidence ledger, PARTLY DRY with blocked sources named).
+The source links in the dashboard establish service scope and public pricing. Campaign approval, actual conversions, earnings and business value remain unverified. The draft agreement is a proposal. Earlier notes in docs are archived for traceability.
 
-Source data: Talentuch SEO loop workbook (Dec 23, 2026). Hypothetical volumes and revenue figures are assumption-labeled estimates, not measured traffic. Pricing/funnel figures are vendor-published benchmarks accessed 23 Dec 2026 with tiers and dates in the research ledger.
+## Regression checks
+
+Run python test_dashboard.py with Playwright for Python and Google Chrome installed. Pass the published URL without a fragment as the first argument to check a deployment. The tests cover eight tabs at two widths, the commission window, zero wins, input bounds, subscription math, inventory counts and category links.

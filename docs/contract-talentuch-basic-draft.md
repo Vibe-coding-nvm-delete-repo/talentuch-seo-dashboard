@@ -13,7 +13,7 @@ This draft is a working starting point, not legal advice. Have it reviewed befor
 
 Check the boxes that apply. Only checked services are part of this agreement.
 
-- [ ] **Lead generation (Schedule A).** Provider finds US (and Canada only if checked here: [ ]) companies with a live SAP need, qualifies the hiring owner in a short call, and books a discovery meeting with the Client team. Client runs sales after the intro.
+- [ ] **Lead generation (Schedule A).** Provider finds US end-user companies (include Canada [ ] and implementation partners [ ] only if selected) with a live SAP need, qualifies the hiring owner in a short call, and books a discovery meeting with the Client team. Client runs sales after the intro.
 - [ ] **SEO (Schedule B).** Provider plans and ships search pages and reports for the Client website, talentuch.com, for the verticals checked in Schedule B.
 
 ## 3. Schedule A: Lead generation
@@ -33,7 +33,7 @@ All five must be true, or it does not count and is not billed:
 1. A person with hiring say attends (not a gatekeeper alone).
 2. A real SAP need is confirmed: role, module, and start window.
 3. The meeting runs at least 20 minutes.
-4. The company is not already a Client client.
+4. The company is neither a current customer nor an active prospect of the Client.
 5. If they no-show once, one reschedule is free. A second no-show is not billed.
 
 ## 4. Schedule B: SEO
@@ -56,7 +56,7 @@ All five must be true, or it does not count and is not billed:
 ## 6. Client responsibilities
 
 - Provide, before first send, a list of current clients and active prospects (names only is enough) so Provider can exclude them.
-- Approve target lists before outreach. Silence for 3 business days after Provider sends a list counts as approval for that list only.
+- Approve target lists before outreach. Confirm approval in writing for each list before outreach starts.
 - Provide logo, case proof, and page access needed for booked meetings and SEO work within 5 business days of request.
 - Run sales after the intro. Provider does not close clients, negotiate rates, or place candidates.
 
