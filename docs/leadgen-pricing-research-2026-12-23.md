@@ -1,3 +1,5 @@
+> **Archived planning notes, 24 December 2026.** UNVERIFIED historic scenarios. Use the [reviewed dashboard](../index.html) for current sources, terms and calculations.
+
 # Lead-gen pricing research ledger (23 Dec 2026)
 
 Question: What is industry-standard pricing for B2B lead generation / appointment setting for a high-ticket niche recruiting agency (SAP recruiting for US end users), and what should Chris charge Talentuch per qualified meeting plus commission?

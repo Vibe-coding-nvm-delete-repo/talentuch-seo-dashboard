@@ -1,3 +1,5 @@
+> **Archived planning notes, 24 December 2026.** UNVERIFIED historic scenarios. Use the [reviewed dashboard](../index.html) for current sources, terms and calculations.
+
 # Talentuch pricing and revenue projection (draft for Chris to approve)
 
 Date: 23 Dec 2026. Grounding: talentuch.com/pricing-and-plans (read 23 Dec 2026 in talentuch-icp.md) and offer.md (their requested model: no setup fee, no retainer for lead gen, pay per qualified meeting plus commission).

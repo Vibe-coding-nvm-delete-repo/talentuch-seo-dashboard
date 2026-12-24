@@ -1,3 +1,5 @@
+> **Archived planning notes, 24 December 2026.** UNVERIFIED historic scenarios. Use the [reviewed dashboard](../index.html) for current sources, terms and calculations.
+
 # Enterprise value gained from SEO: pages to profit model (24 Dec 2026)
 
 Question: if we write the pages, how does traffic become sales and recurring revenue, and what is that worth to Talentuch as enterprise value?
