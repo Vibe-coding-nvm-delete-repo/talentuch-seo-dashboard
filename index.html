@@ -143,12 +143,14 @@ function makeTable(mount, title, rows, cols, filterDefs, intro){
   const thead = mount.querySelector('thead tr');
   const tbody = mount.querySelector('tbody');
   const ctrl = mount.querySelector('.controls');
+  const sels = {};
   (filterDefs || []).forEach(f => {
     const sel = document.createElement('select');
     sel.setAttribute('aria-label', f.label);
     sel.innerHTML = '<option value="">' + esc(f.label) + ': all</option>' + [...new Set(rows.map(r => r[f.key]))].filter(Boolean).sort().map(v => '<option>' + esc(v) + '</option>').join('');
     sel.addEventListener('change', () => { state.filters[f.key] = sel.value; draw(); });
     ctrl.insertBefore(sel, countEl);
+    sels[f.key] = sel;
   });
   cols.forEach(c => {
     const th = document.createElement('th');
@@ -195,16 +197,23 @@ function makeTable(mount, title, rows, cols, filterDefs, intro){
     tbody.replaceChildren(frag);
   }
   draw();
+  return { setFilter: (k, v) => { state.filters[k] = v; if (sels[k]) sels[k].value = v; draw(); } };
 }
 
 /* Tabs */
 document.querySelector('button[data-tab="pages"]').textContent = 'Pages (' + PAGES.length + ')';
 document.querySelector('button[data-tab="competitors"]').textContent = 'Competitors (' + COMPS.length + ')';
+function activateTab(name){
+  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('active', x.dataset.tab === name));
+  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + name));
+}
 document.querySelector('#tabs').addEventListener('click', e => {
   const b = e.target.closest('button[data-tab]'); if (!b) return;
-  document.querySelectorAll('#tabs button').forEach(x => x.classList.toggle('active', x === b));
-  document.querySelectorAll('.panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + b.dataset.tab));
+  activateTab(b.dataset.tab);
+  const h = '#' + b.dataset.tab;
+  if (location.hash !== h) history.pushState(null, '', h);
 });
+window.addEventListener('hashchange', initFromHash);
 
 /* Overview */
 (function overview(){
@@ -270,7 +279,7 @@ const CAT_INFO = {
   ], [], 'One row per category. Traffic = how many people search for it. Client chance = how likely that searcher becomes a paying client. Average is the middle of the two scores.');
 })();
 
-makeTable(document.querySelector('#panel-pages'), 'All pages', PAGES, [
+const pagesTable = makeTable(document.querySelector('#panel-pages'), 'All pages', PAGES, [
   { key:'Category', label:'Category' }, { key:'Topic', label:'Topic' }, { key:'Page', label:'Page', cls:'wrapc' },
   { key:'Slug / Type', label:'Slug / Type', cls:'mono' }, { key:'Status', label:'Status' },
   { key:'Traffic (1-10)', label:'Traffic', num:true, score:true }, { key:'Conversion (1-10)', label:'Client chance', num:true, score:true },
@@ -290,6 +299,16 @@ makeTable(document.querySelector('#panel-revenue'), 'Revenue model (top 10 pages
   { key:'Leads', label:'Buyer leads/mo (middle case)', cls:'wrapc' }, { key:'Customers', label:'Clients/mo (middle case)' }, { key:'MRR', label:'New monthly revenue USD (low-middle-high)' },
   { key:'CTR', label:'Click rate' }, { key:'CVR', label:'Form rate' }, { key:'Close', label:'Close rate' },
 ], [], 'Estimates only, with every assumption shown (click rate, form rate, close rate). Real numbers replace these after launch, checked at day 90.');
+
+/* Deep links: #overview #categories #competitors #revenue #pages and #pages/<Category> (e.g. #pages/SAP%20Hiring) */
+function initFromHash(){
+  const h = decodeURIComponent(location.hash.slice(1) || 'overview');
+  const parts = h.split('/');
+  const tab = parts[0] || 'overview';
+  if (['overview','categories','pages','competitors','revenue'].includes(tab)) activateTab(tab);
+  if (tab === 'pages' && parts[1]) pagesTable.setFilter('Category', parts[1]);
+}
+initFromHash();
 </script>
 </body>
 </html>
