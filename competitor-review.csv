@@ -1,0 +1,161 @@
+﻿ID,Firm,Type,Overlap,Evidence,Source,Original,OriginalName,OriginalCheck,Date
+C001,Talentuch,Self,Talentuch’s own recruiting site,Page read,https://www.talentuch.com/,talentuch.com,Talentuch (self),HTTP 200,2026-12-24
+C002,KORE1,ERP recruiting,SAP consultant staffing,Page read,https://www.kore1.com/sap-consultant-staffing/,kore1.com,KORE1,HTTP 200,2026-12-24
+C003,Next Ventures,ERP recruiting,SAP and Dynamics 365 recruitment,Page read,https://next-ventures.com/,next-ventures.com,Next Ventures,HTTP 200,2026-12-24
+C004,Pearson Carter,ERP recruiting,Dynamics and Power Platform recruitment,Page read,https://www.pearsoncarter.com/,pearsoncarter.com,Pearson Carter,HTTP 200,2026-12-24
+C005,Energize Group,ERP recruiting,SAP and cloud recruitment,Page read,https://www.energizerecruitment.com/,energizerecruitment.com,Energize Group,HTTP 200,2026-12-24
+C006,Eursap,ERP recruiting,European SAP recruitment,Page read,https://eursap.eu/,eursap.eu,Eursap,HTTP 200,2026-12-24
+C007,Conspicuous,ERP recruiting,Dynamics 365 talent search,Page read,https://conspicuous.com/,conspicuous.com,Conspicuous,HTTP 200,2026-12-24
+C008,Hirewell,Other recruiting,Technology recruiting,Search result,https://hirewell.com/recruiting/technology-recruiting,hirewell.com,Hirewell,HTTP 403,2026-12-24
+C009,SecureVision,Recruitment outsourcing,Embedded recruiting and RPO,Page read,https://www.securevision.io/,securevision.io,SecureVision,HTTP 200,2026-12-24
+C010,SecureVision Staffing,Related brand,SecureVision RPO brand also listed at C009,Page read,https://www.securevisionstaffing.com/,securevisionstaffing.com,SecureVision Staffing,HTTP 200,2026-12-24
+C011,Hire With Jarvis,ERP recruiting,ERP recruiting including Microsoft Dynamics,Page read,https://hirewithjarvis.com/,hirewithjarvis.com,Hire With Jarvis,HTTP 200,2026-12-24
+C012,Source Group International,ERP recruiting,SAP recruitment,Page read,https://www.sourcegroupinternational.com/specialisms/sap-recruitment/,sourcegroupinternational.com,Source Group International,HTTP 200,2026-12-24
+C013,ASAP Staffing,ERP recruiting,UK and European SAP recruitment,Page read,https://www.asapstaffing.co.uk/,asapstaffing.co.uk,ASAP Staffing,HTTP 200,2026-12-24
+C014,Cedar Stone Recruitment,ERP recruiting,"SAP, IFS and Dynamics 365 recruiting",Page read,https://cedarstonerec.com/,cedarstonerec.com,Cedar Stone Recruitment,HTTP 200,2026-12-24
+C015,Cygnify,Recruitment outsourcing,Flexible recruitment outsourcing,Page read,https://www.cygnify.io/,cygnify.io,Cygnify,HTTP 200,2026-12-24
+C016,DynamicsFocus,ERP recruiting,Dynamics 365 and NetSuite recruiting,Page read,https://dynamicsfocus.com/,dynamicsfocus.com,DynamicsFocus,HTTP 200,2026-12-24
+C017,Henley Morgan,ERP recruiting,SAP and Business Central recruitment,Page read,https://henleymorgan.com/,henleymorgan.com,Henley Morgan,HTTP 200,2026-12-24
+C018,Nigel Frank / Tenth Revolution,Related brand,Nigel Frank is a Tenth Revolution brand. See C019,Search result,https://www.tenthrevolution.com/our-expertise/nigel-frank/,nigelfrank.com,Nigel Frank / Tenth Revolution,HTTP 403,2026-12-24
+C019,Tenth Revolution Group,ERP recruiting,Microsoft Dynamics recruiting group,Search result,https://www.tenthrevolution.com/our-expertise/enterprise-software/microsoft-dynamics/,tenthrevolution.com,Tenth Revolution Group,HTTP 403,2026-12-24
+C020,Whitehall Resources,ERP recruiting,SAP recruitment,Page read,https://www.whitehallresources.com/,whitehallresources.com,Whitehall Resources,HTTP 200,2026-12-24
+C021,CRM Force,ERP recruiting,Dynamics developer hiring,Search result,https://www.thecrmforce.com/hire-dynamics-365-developer/,unresolved-title-crm-force,CRM Force (unresolved title),Title or domain lookup,2026-12-24
+C022,i3solutions (possible match),Project delivery,Power Platform development teams. Possible match for the generic original title,Page read,https://i3solutions.com/hire-power-platform-developers/,unresolved-title-us-based-microsoft-experts,US-Based Microsoft Experts (unresolved title),Title or domain lookup,2026-12-24
+C023,D365 Staffing,Self,Title matches Talentuch’s Dynamics page. No separate firm established,Page read,https://www.talentuch.com/microsoft-dynamics-recruitment-agency,unresolved-google-title-d365-staffing,D365 Staffing (unresolved title),Title or domain lookup,2026-12-24
+C024,AlpineReach,ERP recruiting,Dynamics 365 talent,Page read,https://alpinereach-solutions.com/,alpinereach-solutions.com,AlpineReach,HTTP 200,2026-12-24
+C025,Axe Recruiting,Recruitment outsourcing,Subscription and retained recruiting,Page read,https://axerecruiting.com/axe-staffing-recruiting-faqs/,axerecruiting.com,Axe Recruiting,HTTP 200,2026-12-24
+C026,Cielo Talent,Recruitment outsourcing,Recruitment outsourcing. Corrected cielo.com to Cielo Talent,Page read,https://www.cielotalent.com/solutions/talent-acquisition/recruitment-process-outsourcing-rpo/,cielo.com,Cielo,HTTP 200,2026-12-24
+C027,CoreSAP Talent,ERP recruiting,SAP staffing and consulting,Page read,https://coresaptalent.com/,coresaptalent.com,CoreSAP Talent,HTTP 200,2026-12-24
+C028,Daniel Ernest,ERP recruiting,ERP and technology search,Page read,https://danielernest.com/,danielernest.com,Daniel Ernest,HTTP 200,2026-12-24
+C029,Darwin Enterprise,ERP recruiting,SAP and HR systems recruiting,Page read,https://darwin-enterprise.com/,darwin-enterprise.com,Darwin Enterprise,HTTP 200,2026-12-24
+C030,Discover Recruitment,ERP recruiting,SAP and technology recruitment,Page read,https://discoverrec.com/,discoverrec.com,Discover Recruitment,HTTP 200,2026-12-24
+C031,DynamiX Project,ERP recruiting,Microsoft Dynamics staffing,Page read,https://dynamix-project.com/about-us/,dynamix-project.com,DynamiX Project,No response,2026-12-24
+C032,Hirewell on Framer,Recruitment outsourcing,Subscription recruiting offer. Ownership link to C008 unconfirmed,Page read,https://hirewell.framer.ai/,hirewell.framer.ai,Hirewell (pricing side property),HTTP 200,2026-12-24
+C033,Main Line IT,ERP recruiting,SAP staff augmentation,Page read,https://mainlinesap.com/,mainlinesap.com,Main Line IT,HTTP 200,2026-12-24
+C034,Mako Professionals,ERP recruiting,ERP staffing including SAP,Search result,https://www.makopros.com/erp-staffing-agency,makopros.com,Mako Professionals,HTTP 406,2026-12-24
+C035,OnHires,Other recruiting,Technology recruiting,Page read,https://www.onhires.com/en,onhires.com,OnHires,HTTP 200,2026-12-24
+C036,PeopleScout,Recruitment outsourcing,Recruitment process outsourcing,Page read,https://www.peoplescout.com/,peoplescout.com,PeopleScout,HTTP 200,2026-12-24
+C037,TalentCollyde,Recruitment outsourcing,Ongoing recruiting support,Page read,https://talentcollyde.com/,talentcollyde.com,TalentCollyde,HTTP 200,2026-12-24
+C038,Washington Frank,Related brand,Washington Frank is part of Tenth Revolution. See C019,Search result,https://www.tenthrevolution.com/es/nuestra-experiencia/washington-frank/,washingtonfrank.com,Washington Frank,HTTP 403,2026-12-24
+C039,Beyond Key,Project delivery,Business Central development services,Page read,https://www.beyondkey.com/hire-dynamics-365-business-central-developer,unresolved-title-beyond-key,Beyond Key (unresolved title),Title or domain lookup,2026-12-24
+C040,DynamicsSmartz,Project delivery,Dedicated Dynamics contract resources,Page read,https://www.dynamicssmartz.com/dedicated-contract-resources.php,unresolved-title-dynamicsmartz,DynamicsSmartz (unresolved title),Title or domain lookup,2026-12-24
+C041,Glocomms,ERP recruiting,SAP recruiting,Search result,https://www.glocomms.com/en-us/request-talent/sap-recruitment,unresolved-title-glocomms,Glocomms (unresolved title),Title or domain lookup,2026-12-24
+C042,iT2,Project delivery,SAP integration consulting,Page read,https://itservices2.com/sap-integration-consultant/,unresolved-title-it2,iT2 (unresolved title),Title or domain lookup,2026-12-24
+C043,Mobilunity,Project delivery,Dedicated Dynamics development teams,Search result,https://mobilunity.com/tech/hire-dynamics-365-developers/,unresolved-title-mobilunity,Mobilunity (unresolved title),Title or domain lookup,2026-12-24
+C044,Tenthpin,Project delivery,Technology consulting for life sciences,Page read,https://tenthpin.com/en/consulting,unresolved-title-tenthpin,Tenthpin (unresolved title),Title or domain lookup,2026-12-24
+C045,Altura Talent,Other recruiting,Executive search in Australia,Search result,https://alturatalent.com.au/about/,alturatalent.com.au,Altura Talent,HTTP 406,2026-12-24
+C046,Cubiq Recruitment,ERP recruiting,Deep technology recruitment,Page read,https://www.cubiqrecruitment.com/,cubiqrecruitment.com,Cubiq Recruitment,HTTP 200,2026-12-24
+C047,D365 Market,Hiring platform,Dynamics vacancy marketplace,Search result,https://d365market.com/,d365market.com,D365 Market,HTTP 429,2026-12-24
+C048,Dexian,ERP recruiting,Technology staffing,Page read,https://dexian.com/,dexian.com,Dexian,HTTP 200,2026-12-24
+C049,Empiric,ERP recruiting,SAP and niche ERP recruiting,Page read,https://empiric.com/,empiric.com,Empiric,HTTP 200,2026-12-24
+C050,ExpertHiring,ERP recruiting,SAP and ERP hiring,Page read,https://www.experthiring.com:443/,experthiring.com,ExpertHiring,HTTP 200,2026-12-24
+C051,Gravitas Recruitment Group,Other recruiting,Technology recruiting,Page read,https://www.gravitasgroup.co.uk/,gravitasgroup.co.uk,Gravitas Recruitment Group,HTTP 200,2026-12-24
+C052,Insight Global,Other recruiting,IT staffing,Page read,https://insightglobal.com/locations/california/staffing-agency-irvine-ca/,insightglobal.com,Insight Global,HTTP 200,2026-12-24
+C053,Momento,Recruitment outsourcing,French recruitment subscription,Page read,https://momentofr.com/,momentofr.com,Momento,HTTP 200,2026-12-24
+C054,Recruit 121,ERP recruiting,SAP recruitment,Page read,https://recruit121.com/,recruit121.com,Recruit 121,HTTP 200,2026-12-24
+C055,TEKsystems,Other recruiting,IT workforce services,Search result,https://www.teksystems.com/en/who-we-are,teksystems.com,TEKsystems,HTTP 403,2026-12-24
+C056,La Fosse,ERP recruiting,SAP recruitment,Search result,https://www.lafosse.com/services/sap/,lafosse.com,La Fosse,HTTP 200,2026-12-24
+C057,Blue Signal,ERP recruiting,Chicago SAP recruitment,Page read,https://bluesignal.com/sap-recruiters-in-chicago/,unresolved-title-blue-signal,Blue Signal (unresolved title),Title or domain lookup,2026-12-24
+C058,DYN Collective,ERP recruiting,Dynamics 365 staffing,Page read,https://dyncollective.com/,unresolved-title-dyn-collective,DYN Collective (unresolved title),Title or domain lookup,2026-12-24
+C059,Eco-Staff,ERP recruiting,Microsoft Dynamics ERP staffing,Page read,https://eco-staff.com/services/it-services/,unresolved-title-eco-staff,Eco-Staff (unresolved title),Title or domain lookup,2026-12-24
+C060,PraviMinds,Project delivery,AX upgrade consulting,Search result,https://praviminds.com/dynamics-ax-to-f-and-o-upgrade/,unresolved-title-praviminds,PraviMinds (unresolved title),Title or domain lookup,2026-12-24
+C061,Remundo,Content overlap,Dynamics AX job description template,Page read,https://remundo.com/job-description/dynamics-ax-consultant,unresolved-title-remundo,Remundo (unresolved title),Title or domain lookup,2026-12-24
+C062,Revolent,Project delivery,Business Central talent development,Search result,https://www.revolentgroup.com/services/microsoft/business-central/,unresolved-title-revolent,Revolent (unresolved title),Title or domain lookup,2026-12-24
+C063,167 Solutions,ERP recruiting,ERP and SAP specialist recruiting,Page read,https://www.167solutions.com/,167solutions.com,167 Solutions,HTTP 200,2026-12-24
+C064,Collabera,Other recruiting,Contract staffing,Search result,https://www.collabera.com/contingent-contracting-staffing/,collabera.com,Collabera,HTTP 403,2026-12-24
+C065,Dover,Recruitment outsourcing,Fractional recruiters for startups,Page read,https://www.dover.com/,dover.com,Dover,HTTP 200,2026-12-24
+C066,Invind,ERP recruiting,SAP and technical recruiting,Page read,https://invind.com/,invind.com,Invind,HTTP 200,2026-12-24
+C067,Judge Group,Other recruiting,IT staffing,Page read,https://www.judge.com/talent-staffing-executive-search/it-staffing/,judge.com,Judge Group,HTTP 200,2026-12-24
+C068,VanHack,Other recruiting,Developer hiring,Page read,https://vanhack.com/,vanhack.com,VanHack,HTTP 200,2026-12-24
+C069,Workwolf,Recruitment outsourcing,Flat-fee recruiting,Page read,https://workwolf.com/plans-for-employers-recruiters/,workwolf.com,Workwolf,HTTP 200,2026-12-24
+C070,Than Money,Unresolved,Ambiguous phrase with no reliable company match,UNVERIFIED,,unresolved-title-than-money,Than Money (unresolved title),Title or domain lookup,2026-12-24
+C071,Rekruitec,Recruitment outsourcing,Recruitment subscription for smaller companies,Page read,https://www.rekruitec.com,rekruitec.com,Rekruitec,HTTP 200,2026-12-24
+C072,Staffing Corporate,Content overlap,Outsourcing comparison directory,Page read,https://staffingcorporate.com/,staffingcorporate.com,Staffing Corporate (Outsourcing Insider),HTTP 200,2026-12-24
+C073,indeed.com,Hiring platform,General job search and hiring platform,Search result,https://www.indeed.com/,indeed.com,indeed.com,HTTP 403,2026-12-24
+C074,growjo.com,Excluded,Company data directory,Search result,https://growjo.com/,growjo.com,Growjo,HTTP 403,2026-12-24
+C075,louisianaworks.net,Excluded,State workforce search result. Original host unconfirmed,Search result,https://jobs.la.gov/,louisianaworks.net,louisianaworks.net,HTTP 403,2026-12-24
+C076,hireright.com,Excluded,Background screening,Page read,https://www.hireright.com/,hireright.com,hireright.com,HTTP 200,2026-12-24
+C077,hireology.com,Hiring platform,Applicant tracking software,Page read,https://www.hireology.com/,hireology.com,hireology.com,HTTP 200,2026-12-24
+C078,unresolved-generic-brandless-hire-titles,Unresolved,Mixed anonymous titles. Proxify matches one phrase only,Search result,https://proxify.io/hire-dynamics-ax-developers,unresolved-generic-brandless-hire-titles,Brandless Hire Titles (unresolved-generic),Title or domain lookup,2026-12-24
+C079,hcm41.sapsf.com,Excluded,SuccessFactors login,Page read,https://hcm41.sapsf.com/sf/start/,hcm41.sapsf.com,hcm41.sapsf.com,HTTP 200,2026-12-24
+C080,hireoc.org,Excluded,Local employment reentry support,Page read,https://hireoc.org/,hireoc.org,hireoc.org,HTTP 200,2026-12-24
+C081,higher-hire.com,Hiring platform,General vacancy search,Page read,https://higher-hire.com/,higher-hire.com,higher-hire.com,HTTP 200,2026-12-24
+C082,hireheroesusa.org,Excluded,Employment support and job board,Search result,https://jobs.hireheroesusa.org/,hireheroesusa.org,hireheroesusa.org,HTTP 403,2026-12-24
+C083,login.concursolutions.com,Excluded,Concur sign-in,Page read,https://www.concursolutions.com/,login.concursolutions.com,login.concursolutions.com,HTTP 200,2026-12-24
+C084,experience.dynamics.com,Content overlap,Dynamics user community,Page read,https://experience.dynamics.com/,experience.dynamics.com,experience.dynamics.com,HTTP 200,2026-12-24
+C085,hirequest.com,Other recruiting,General staffing network,Page read,https://hirequest.com/,hirequest.com,hirequest.com,HTTP 200,2026-12-24
+C086,reddit.com,Excluded,General discussion site,Page read,https://www.reddit.com/,reddit.com,reddit.com,HTTP 200,2026-12-24
+C087,home.ci.ai.dynamics.com,Excluded,Customer Insights application,Page read,https://home.ci.ai.dynamics.com/,home.ci.ai.dynamics.com,home.ci.ai.dynamics.com,HTTP 200,2026-12-24
+C088,msft.ci.ai.dynamics.com,Excluded,Customer Insights application,Page read,https://msft.ci.ai.dynamics.com/,msft.ci.ai.dynamics.com,msft.ci.ai.dynamics.com,HTTP 200,2026-12-24
+C089,detail.chiebukuro.yahoo.co.jp,Excluded,Japanese Q&A site,Page read,https://chiebukuro.yahoo.co.jp/,detail.chiebukuro.yahoo.co.jp,detail.chiebukuro.yahoo.co.jp,HTTP 200,2026-12-24
+C090,simplyhired.com,Hiring platform,Job search engine,Search result,https://www.simplyhired.com/,simplyhired.com,simplyhired.com,HTTP 403,2026-12-24
+C091,ilsos.gov,Excluded,Illinois government site,Search result,https://www.ilsos.gov/,ilsos.gov,ilsos.gov,No response,2026-12-24
+C092,forums.commentcamarche.net,Excluded,IT support forum,Page read,https://forums.commentcamarche.net/forum/,forums.commentcamarche.net,forums.commentcamarche.net,HTTP 200,2026-12-24
+C093,nytimes.com,Unresolved,Blocked and no usable first-party result,UNVERIFIED,https://www.nytimes.com/,nytimes.com,nytimes.com,HTTP 403,2026-12-24
+C094,united.com,Excluded,Airline reservations,Search result,https://www.united.com/en/us/deals/flights,united.com,united.com,No response,2026-12-24
+C095,cnbc.com,Excluded,Business news,Search result,https://www.cnbc.com/,cnbc.com,cnbc.com,HTTP 403,2026-12-24
+C096,ups.com,Excluded,Package tracking,Search result,https://www.ups.com/track?loc=EN_EN,ups.com,ups.com,HTTP 200,2026-12-24
+C097,anydesk.com,Excluded,Remote desktop software,Search result,https://anydesk.com/en/downloads/windows,anydesk.com,anydesk.com,HTTP 403,2026-12-24
+C098,apps.ilsos.gov,Excluded,Illinois business lookup,Search result,https://apps.ilsos.gov/businessentitysearch/?lng=en-US,apps.ilsos.gov,apps.ilsos.gov,HTTP 403,2026-12-24
+C099,businessinsider.com,Excluded,Business news site,Page read,https://www.businessinsider.com/,businessinsider.com,businessinsider.com,HTTP 200,2026-12-24
+C100,cnn.com,Excluded,News publisher,Page read,https://www.cnn.com/,cnn.com,cnn.com,HTTP 200,2026-12-24
+C101,d365.org,Excluded,Daily devotionals unrelated to Dynamics,Search result,https://d365.org/,d365.org,d365.org,HTTP 403,2026-12-24
+C102,freelancer.com,Hiring platform,Freelance contractor marketplace,Page read,https://www.freelancer.com/,freelancer.com,freelancer.com,HTTP 200,2026-12-24
+C103,m365.cloud.microsoft,Excluded,Microsoft 365 login,Page read,https://m365.cloud.microsoft/,m365.cloud.microsoft,m365.cloud.microsoft,HTTP 200,2026-12-24
+C104,portal.ilsos.gov,Excluded,Government trademark lookup,Page read,https://portal.ilsos.gov/trademarksearch.html,portal.ilsos.gov,portal.ilsos.gov,No response,2026-12-24
+C105,remote.com,Hiring platform,International sourcing software,Page read,https://remote.com/blog/product/remote-launches-recruit-talent-sourcing-made-simple-through-ai,remote.com,remote.com,HTTP 200,2026-12-24
+C106,upwork.com,Hiring platform,Freelance SAP projects,Search result,https://www.upwork.com/,upwork.com,upwork.com,HTTP 403,2026-12-24
+C107,yelp.com,Excluded,Local business reviews,Search result,https://blog.yelp.com/wp-content/uploads/2020/09/Guide-to-showcasing-your-business-online-English.pdf#page=8,yelp.com,yelp.com,HTTP 403,2026-12-24
+C108,app.nav.com,Excluded,Nav business account app,Page read,https://app.nav.com/login/?referer=L2hvbWUv,app.nav.com,app.nav.com,HTTP 200,2026-12-24
+C109,app.powerbi.com,Excluded,Power BI application,Page read,https://app.powerbi.com/,app.powerbi.com,app.powerbi.com,HTTP 200,2026-12-24
+C110,bizjournals.com,Excluded,Business news,Search result,https://www.bizjournals.com/pacific/news/,bizjournals.com,bizjournals.com,HTTP 403,2026-12-24
+C111,bokeptoket.app,Unresolved,No reliable recruiting match. Domain not opened,UNVERIFIED,,bokeptoket.app,bokeptoket.app,Title or domain lookup,2026-12-24
+C112,business.facebook.com,Excluded,Business advertising tools,Page read,https://business.facebook.com/business/loginpage/?next=https%3A%2F%2Fbusiness.facebook.com%2F%3Fnav_ref%3Dbiz_unified_f3_login_page_to_mbs&login_options%5B0%5D=FB&login_options%5B1%5D=IG&login_options%5B2%5D=SSO&config_ref=biz_login_tool_flavor_mbs,business.facebook.com,business.facebook.com,HTTP 200,2026-12-24
+C113,businessexpress.maryland.gov,Excluded,Maryland business registration,Page read,https://businessexpress.maryland.gov/,businessexpress.maryland.gov,businessexpress.maryland.gov,HTTP 200,2026-12-24
+C114,economictimes.indiatimes.com,Excluded,Business news,Page read,https://economictimes.indiatimes.com/industry/2,economictimes.indiatimes.com,economictimes.indiatimes.com,HTTP 403,2026-12-24
+C115,fiverr.com,Hiring platform,SAP freelance services,Search result,https://www.fiverr.com/gigs/sap,fiverr.com,fiverr.com,HTTP 403,2026-12-24
+C116,freelancer.in,Duplicate,Regional site for Freelancer at C102,Page read,https://www.freelancer.in/,freelancer.in,freelancer.in,HTTP 200,2026-12-24
+C117,imdb.com,Excluded,Film database,Search result,https://www.imdb.com/search/title/?groups=top_250,imdb.com,imdb.com,HTTP 403,2026-12-24
+C118,implementationportal.dynamics.com,Excluded,Dynamics implementation portal,Page read,https://implementationportal.dynamics.com/,implementationportal.dynamics.com,implementationportal.dynamics.com,HTTP 200,2026-12-24
+C119,investopedia.com,Excluded,Financial education,Page read,https://www.investopedia.com/,investopedia.com,investopedia.com,HTTP 200,2026-12-24
+C120,lingbokep.com,Unresolved,No hiring evidence from domain lookup. Site not opened,UNVERIFIED,,lingbokep.com,lingbokep.com,Title or domain lookup,2026-12-24
+C121,m.vidio.com,Excluded,Entertainment streaming,Page read,https://m.vidio.com/,m.vidio.com,m.vidio.com,HTTP 200,2026-12-24
+C122,nav.com,Excluded,Business credit tools,Page read,https://www.nav.com/,nav.com,nav.com,HTTP 200,2026-12-24
+C123,nav.dasa.com.br,Excluded,Medical exam portal,Search result,https://nav.dasa.com.br/exames,nav.dasa.com.br,nav.dasa.com.br,HTTP 403,2026-12-24
+C124,nav.no,Excluded,Norwegian public services,Page read,https://www.nav.no/,nav.no,nav.no,HTTP 200,2026-12-24
+C125,netflix.com,Excluded,Streaming service,Page read,https://www.netflix.com/,netflix.com,netflix.com,HTTP 200,2026-12-24
+C126,pizzacalifornia.com,Excluded,Restaurant,Page read,https://pizzacalifornia.com/,pizzacalifornia.com,pizzacalifornia.com,HTTP 200,2026-12-24
+C127,portal.office.com,Excluded,Office login,Page read,https://login.microsoftonline.com/common/oauth2/v2.0/authorize?client_id=4765445b-32c6-49b0-83e6-1d93765276ca&redirect_uri=https%3A%2F%2Fm365.cloud.microsoft%2Flandingv2&response_type=code%20id_token&scope=openid%20profile%20offline_access%20https%3A%2F%2Fwww.office.com%2Fv2%2FOfficeHome.All&response_mode=form_post&nonce=639337035642688913.ZDBiZTJjYTgtZjE4MC00MTBmLTg4OGQtYzI0MGI0MGFkMWE5ZjU4MGI1N2UtZjg3NC00NjMxLWI4MGUtZjAwYWE4ZmEyMDNl&client-request-id=207fa838-14f8-4f89-b3c9-fe4d94f4803f&siwa=1&siwg=1&state=eJhtgK6yxiDeQrMK8K1MDJDFzF-Xn_x67OjjKXsUdkF7EOOo4CYtfzQ2en1_9DAuvKgnr1ti3ENxN8hVGzYiKOUg1YJMh5-JQFReYQcDC3EEw9yDYXlGHTqLMWacLW8LBgh-2YvrMbX6qnBpej30Y45vWZOWV4-x362JuGwVXWcRIwwu_631N0ujmN4eR7pdBLY8bjH2WbkFR5JwE3zolMAv6DnUVClM3CsIZX9V84pt1-QH7zTSWQtv4lfeYlqI5qtYdYjZ9l0dJwa0QQHnVOlM2l3tOTSw3LzUO5y-hQPChN8zKQ27FMkB84IUfdTPlDw4NJqlDVhvE0kZtGPIBqE4K4oYHQcePZYyIxWsG9og27JDFZro0eDVI9_EOp7KbQmgC-sF4W8W445QoFD-SQ&x-client-SKU=ID_NET10_0&x-client-ver=8.22.0.0,portal.office.com,portal.office.com,HTTP 200,2026-12-24
+C128,remote.co,Hiring platform,Remote job listings,Search result,https://remote.co/,remote.co,remote.co,No response,2026-12-24
+C129,remotepc.com,Excluded,Remote access software,Page read,https://www.remotepc.com/,remotepc.com,remotepc.com,HTTP 200,2026-12-24
+C130,s.crm.dynamics.com,Excluded,Dynamics CRM app,Page read,https://s.crm.dynamics.com/appportal/sg/notification.aspx,s.crm.dynamics.com,s.crm.dynamics.com,HTTP 200,2026-12-24
+C131,teamviewer.com,Excluded,Remote desktop product,Page read,https://www.teamviewer.com/en-us/,teamviewer.com,teamviewer.com,HTTP 200,2026-12-24
+C132,theupsstore.com,Excluded,Shipping and printing services,Page read,https://theupsstore.com/,theupsstore.com,theupsstore.com,HTTP 200,2026-12-24
+C133,tripadvisor.com,Excluded,Travel directory,Search result,https://www.tripadvisor.com/Hotels,tripadvisor.com,tripadvisor.com,HTTP 403,2026-12-24
+C134,vpn.ilsos.gov,Unresolved,Government host with no readable public evidence,UNVERIFIED,https://vpn.ilsos.gov/,vpn.ilsos.gov,vpn.ilsos.gov,HTTP 200,2026-12-24
+C135,yellowpages.com,Excluded,Business directory,Search result,https://www.yellowpages.com/,yellowpages.com,yellowpages.com,HTTP 403,2026-12-24
+C136,youporn.com,Unresolved,No recruiting match. Site not opened,UNVERIFIED,,youporn.com,youporn.com,Title or domain lookup,2026-12-24
+C137,sap.com,Content overlap,ERP product documentation,Page read,https://help.sap.com/docs/r/p/SAP_S4HANA_ON-PREMISE,sap.com,sap.com,HTTP 403,2026-12-24
+C138,me.sap.com,Excluded,SAP customer portal,Page read,https://me.sap.com/,me.sap.com,me.sap.com,HTTP 200,2026-12-24
+C139,merriam-webster.com,Excluded,Dictionary,Page read,https://www.merriam-webster.com:443/,merriam-webster.com,merriam-webster.com,HTTP 200,2026-12-24
+C140,dictionary.cambridge.org,Excluded,Dictionary,Search result,https://dictionary.cambridge.org/dictionary/english/dictionary,dictionary.cambridge.org,dictionary.cambridge.org,HTTP 403,2026-12-24
+C141,account.sap.com,Excluded,SAP account management,Page read,https://account.sap.com/sam/,account.sap.com,account.sap.com,HTTP 200,2026-12-24
+C142,learning.sap.com,Content overlap,SAP training and credentials,Page read,https://learning.sap.com/,learning.sap.com,learning.sap.com,HTTP 200,2026-12-24
+C143,support.sap.com,Content overlap,SAP support articles,Page read,https://support.sap.com/en/index.html,support.sap.com,support.sap.com,HTTP 200,2026-12-24
+C144,en.wikipedia.org,Excluded,General encyclopedia,Search result,https://en.wikipedia.org/wiki/SAP_ERP,en.wikipedia.org,en.wikipedia.org,HTTP 403,2026-12-24
+C145,microsoft.com,Content overlap,Microsoft product publisher,Page read,https://www.microsoft.com/en-us,microsoft.com,microsoft.com,HTTP 200,2026-12-24
+C146,launchpad.support.sap.com,Excluded,SAP support portal,Search result,https://support.sap.com/content/s4m/help.html?anchorId=section_792239252,launchpad.support.sap.com,launchpad.support.sap.com,HTTP 200,2026-12-24
+C147,thefreedictionary.com,Unresolved,No usable first-party result,UNVERIFIED,https://thefreedictionary.com/,thefreedictionary.com,thefreedictionary.com,HTTP 403,2026-12-24
+C148,myaccount.microsoft.com,Excluded,Microsoft account portal,Page read,https://myaccount.microsoft.com/,myaccount.microsoft.com,myaccount.microsoft.com,HTTP 200,2026-12-24
+C149,en.m.wikipedia.org,Excluded,Mobile encyclopedia,Search result,https://en.wikipedia.org/wiki/Microsoft_Dynamics_365,en.m.wikipedia.org,en.m.wikipedia.org,HTTP 403,2026-12-24
+C150,dictionary.com,Excluded,Dictionary,Page read,https://www.dictionary.com/,dictionary.com,dictionary.com,HTTP 200,2026-12-24
+C151,support.microsoft.com,Content overlap,Product support guides,Page read,https://support.microsoft.com/en-us/,support.microsoft.com,support.microsoft.com,HTTP 200,2026-12-24
+C152,account.microsoft.com,Excluded,Account login,Search result,https://account.microsoft.com/,account.microsoft.com,account.microsoft.com,No response,2026-12-24
+C153,learn.microsoft.com,Content overlap,Microsoft product documentation and training,Page read,https://learn.microsoft.com/en-us/,learn.microsoft.com,learn.microsoft.com,HTTP 200,2026-12-24
+C154,de.wikipedia.org,Excluded,German encyclopedia,Search result,https://de.wikipedia.org/wiki/SAP_ERP,de.wikipedia.org,de.wikipedia.org,HTTP 403,2026-12-24
+C155,entra.microsoft.com,Excluded,Identity admin portal,Page read,https://entra.microsoft.com/,entra.microsoft.com,entra.microsoft.com,HTTP 200,2026-12-24
+C156,remotedesktop.google.com,Excluded,Remote desktop app,Page read,https://remotedesktop.google.com/,remotedesktop.google.com,remotedesktop.google.com,HTTP 200,2026-12-24
+C157,apps.microsoft.com,Excluded,Software store,Search result,https://apps.microsoft.com/collections/computed/games/topfree?gl=US&hl=en-us,apps.microsoft.com,apps.microsoft.com,HTTP 403,2026-12-24
+C158,msxportal.microsoft.com,Excluded,Microsoft application portal,Page read,https://msxportal.microsoft.com/,msxportal.microsoft.com,msxportal.microsoft.com,HTTP 200,2026-12-24
+C159,mysignins.microsoft.com,Excluded,Sign-in activity,Page read,https://mysignins.microsoft.com/,mysignins.microsoft.com,mysignins.microsoft.com,HTTP 200,2026-12-24
+C160,techcommunity.microsoft.com,Content overlap,Technical community discussions,Page read,https://techcommunity.microsoft.com/,techcommunity.microsoft.com,techcommunity.microsoft.com,HTTP 200,2026-12-24
