@@ -34,14 +34,42 @@ with sync_playwright() as w:
  assert all(n in revenue for n in ['$2,998','$17,988','$750']),revenue
  put('wins',0)
  assert 'N/A' in p.inner_text('#seo-out')
- assert p.locator('#panel-pages tbody tr').count()==33
- assert p.locator('#panel-competitors tbody tr').count()==7
- assert p.locator('#panel-categories tbody tr').count()==7
- assert p.locator('#panel-pages tbody a').count()==33
+ assert p.locator('#panel-pages tbody tr').count()==237
+ assert p.locator('#panel-competitors tbody tr').count()==87
+ assert p.locator('#panel-categories tbody tr').count()==18
+ assert p.locator('#panel-pages tbody a').count()==237
+ rows=p.locator('#panel-pages tbody tr').all_inner_texts()
+ assert len(set(row.split('\t')[0] for row in rows))==237
+ assert sum('Hub copy' in row and 'SAP' in row for row in rows)==13
+ assert any('Hire Business Central Developers' in row and 'Live page' in row for row in rows)
+ assert any('Salary' in row and 'Needs data' in row for row in rows)
+ firms=p.inner_text('#panel-competitors tbody')
+ for firm in ['Eursap','Whitehall','Next Ventures','Pearson Carter','Henley Morgan','Energize','Recruit 121','Conspicuous','DynamicsFocus']:
+  assert firm in firms,firm
  p.goto(url+'#pages/SAP%20Hiring')
  p.wait_for_function("document.querySelector('#panel-pages select').value==='SAP Hiring'")
  p.goto(url+'#pages')
  p.wait_for_function("document.querySelector('#panel-pages select').value===''")
  assert 'unresolved-title' not in p.content()
  assert not errors,errors
+ assert p.locator('#panel-pages tbody tr').count()==237
+ p.click('[data-tab="competitors"]')
+ p.select_option('#panel-competitors select[aria-label="Type"]',label="ERP recruiting")
+ assert p.locator('#panel-competitors tbody tr').count()==35
  b.close()
+
+import csv, json, subprocess
+original=subprocess.check_output(['git','show','f5534c9:index.html']).decode()
+for name,field,key,count in [('page','Page','PAGES',237),('competitor','Domain','COMPS',160)]:
+ source=json.loads(original.split('const '+key+' = ')[1].split(';\n')[0])
+ with open(name+'-review.csv',encoding='utf-8-sig') as file:
+  audit=list(csv.DictReader(file))
+ assert len(audit)==len(source)==count
+ assert [r['Original'] for r in audit]==[r[field] for r in source]
+ assert len({r['ID'] for r in audit})==count
+ if key=='PAGES':
+  assert [r['OriginalPath'] for r in audit]==[r['Slug / Type'] for r in source]
+  assert all(r['Check'] and r['Notes'] for r in audit)
+ else:
+  assert all(r['Type'] and r['Overlap'] for r in audit)
+ print(name,count,'original records reconciled')
